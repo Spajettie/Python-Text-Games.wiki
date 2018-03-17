@@ -28,8 +28,6 @@ There are 7 different environments. They are:
 7. Rainforest
 These biomes are the habitats of animals that you can hunt. Travelling between them takes two days, and as such, you will lose 10% health every time you travel. Staying in a biome for the day will not decrease your health. The "danger" notifier isn't representative of the actual hazard a biome possesses. Some biomes are easier than others.
 
->"While developing Hunger, I noticed a problem with the biomes. The desert biome was barely any use, because only one animal lived there, and the marsh biome was too easy, as the food in there couldn't attack. I came up with a new danger for the marsh: mosquitoes."
-
 Mosquitoes are a danger in the marsh that make sure you cannot stock up on fish and game and survive for a long period. There is a 60% chance of being bitten by mosquitoes upon hunting in the marshes. These mosquitoes last for 7 days and deal 2 damage each time one day passes. While you lose 35 health in 7 days without mosquitoes, you lose 49 health in 7 days with mosquitoes. The damage seems insignificant, but it can quickly spell demise if no food is found to sustain the HP bar. The biomes will be balanced once the code has been compacted.
 
 ### Hunting
